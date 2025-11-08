@@ -1,0 +1,1 @@
+this program counts the number of symbol, consonants, vowels, characters, and digits  
